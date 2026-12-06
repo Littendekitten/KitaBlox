@@ -7,7 +7,9 @@
   <meta name="description" content="KitaBlox is an independent voxel survival game by KitaCat. Explore, gather, build and survive.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="KitaBlox — A KitaCat Game">
-  <meta property="og:description" content="Explore. Create. Survive. Follow the alpha and get the latest Windows release.">
+  <meta property="og:description" content="Explore. Create. Survive. Download the latest KitaBlox Windows alpha and sign in with KitaCat ID.">
+  <meta property="og:url" content="https://littendekitten.github.io/">
+  <link rel="canonical" href="https://littendekitten.github.io/">
   <meta property="og:image" content="assets/kitablox-cat.png">
   <title>KitaBlox — A KitaCat Game</title>
   <link rel="icon" href="assets/favicon.ico" sizes="any">
@@ -16,6 +18,7 @@
   <link rel="stylesheet" href="styles.css">
   <script src="site-config.js"></script>
   <script src="app.js" defer></script>
+  <script type="module" src="firebase-auth.js"></script>
 </head>
 <body>
   <div class="page-glow page-glow-one" aria-hidden="true"></div>
@@ -121,23 +124,43 @@
 
     <section class="section-wrap account-section" id="accounts">
       <div class="account-card">
-        <div class="account-emblem"><img src="assets/kitablox-cat.png" alt="" /></div>
+        <div class="account-emblem"><img src="assets/kitablox-cat.png" alt="KitaBlox orange cat mascot" /></div>
         <div class="account-copy">
           <div class="section-kicker">03 / ONE IDENTITY</div>
-          <h2>One day, one <span>KitaCat ID.</span></h2>
-          <p>A shared account for your KitaCat profile, player name and future community features. KitaCat ID is planned, not live yet.</p>
-          <div class="account-chips"><span>Player profile</span><span>Future skins</span><span>Community features</span></div>
+          <h2>Meet your <span>KitaCat ID.</span></h2>
+          <p>Use Google to sign in to your KitaCat identity. This early preview verifies your account with Firebase Authentication. Custom player names, skins, cloud saves and friends are not available yet.</p>
+          <div class="account-chips"><span>Google sign-in</span><span>Firebase Authentication</span><span>More features later</span></div>
         </div>
-        <div class="account-status"><span class="status-pulse"></span><strong>IN DEVELOPMENT</strong><small>Account sign-in isn't available yet.</small></div>
+
+        <div class="account-auth-panel" id="account-signin-panel">
+          <span class="account-state-dot"></span>
+          <strong id="account-state-title">KitaCat ID preview</strong>
+          <small id="account-state-description">Sign in with Google to continue.</small>
+          <button class="google-signin-button" id="google-sign-in" type="button" disabled>
+            <span class="google-g" aria-hidden="true">G</span>
+            <span>Continue with Google</span>
+          </button>
+          <small class="auth-message" id="auth-message" role="status" aria-live="polite">Your Google account is used only to authenticate this KitaCat ID preview.</small>
+        </div>
+
+        <div class="account-auth-panel account-profile-panel" id="account-profile-panel" hidden>
+          <div class="profile-heading">
+            <img id="account-avatar" src="assets/kitablox-cat.png" alt="" />
+            <div><strong id="account-display-name">Signed in</strong><small id="account-email"></small></div>
+          </div>
+          <span class="signed-in-pill"><span class="signed-in-dot"></span> SIGNED IN</span>
+          <button class="account-signout-button" id="google-sign-out" type="button">Sign out</button>
+          <small class="auth-message" id="profile-message" role="status" aria-live="polite">Your KitaCat ID preview session is active.</small>
+        </div>
       </div>
-      <div class="account-footnote">The planned first sign-in option is Google through Firebase Authentication, with a KitaCat username and profile. Other sign-in options can be added later.</div>
+      <div class="account-footnote">Google is the authentication provider; Firebase manages the sign-in session. This preview does not yet create a public username or save a profile in Firestore. Read the <a href="privacy.html">privacy and account notes</a> before signing in. More sign-in methods may be added later.</div>
     </section>
 
     <section class="section-wrap faq-section" id="faq">
       <div class="section-heading"><div><div class="section-kicker">04 / GOOD TO KNOW</div><h2>Quick answers.</h2></div><p>More details will be added as KitaBlox moves through alpha.</p></div>
       <div class="faq-list">
         <details><summary>Is KitaBlox free?</summary><p>Check the terms attached to each release. The website will link to the current official release and its licence information.</p></details>
-        <details><summary>Does KitaBlox need a Microsoft account?</summary><p>The current single-player alpha is a separate project and does not use Minecraft or Microsoft account sign-in. Future KitaCat account features are still being planned.</p></details>
+        <details><summary>Does KitaBlox need a Microsoft account?</summary><p>No. KitaBlox is an independent game and does not use Minecraft or Microsoft account sign-in. The website has an optional KitaCat ID preview using Google sign-in through Firebase.</p></details>
         <details><summary>Where do I report a bug?</summary><p>Once the GitHub repository is connected, use its Issues page to report reproducible bugs. Include your game version, what you expected, what happened and any relevant log.</p></details>
         <details><summary>Can I make mods?</summary><p>Modding support is part of the direction for KitaBlox. Check the documentation for the specific build before installing or sharing mods.</p></details>
       </div>
@@ -148,7 +171,7 @@
     <div class="section-wrap footer-inner">
       <a class="brand footer-brand" href="#top"><img src="assets/kitablox-cat.png" alt="" class="brand-icon"><span class="brand-word">Kita<span>Blox</span><small>A KITACAT GAME</small></span></a>
       <p>Made with curiosity, blocks and a little orange cat.</p>
-      <span class="footer-copy">© <span id="year"></span> KitaCat · Independent game project</span>
+      <span class="footer-copy">© <span id="year"></span> KitaCat · <a href="privacy.html">Privacy</a> · Independent game project</span>
     </div>
   </footer>
 </body>

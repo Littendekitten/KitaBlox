@@ -131,3 +131,52 @@ h1, h2, h3, p { margin-top: 0; }
   .section-wrap { width: min(100% - 32px, var(--max)); }.site-header { min-height: 72px; padding: 10px 16px; gap: 10px; }.brand-icon { width: 39px; height: 39px; }.brand-word { font-size: 19px; }.header-cta { padding: 9px 11px; font-size: 10px; }.main-nav { gap: 18px; font-size: 11px; overflow-x: auto; justify-content: flex-start; }.hero { padding-top: 50px; padding-bottom: 48px; }.hero h1 { font-size: clamp(43px, 13vw, 60px); }.hero-lede { font-size: 15px; }.hero-art { min-height: 345px; }.mascot-card { width: min(300px, 78%); }.hero-mascot { max-height: 215px; }.art-orbit.orbit-a { width: 310px; height: 220px; }.art-orbit.orbit-b { width: 280px; height: 280px; }.label-left { left: -2px; top: 49px; }.label-right { right: -5px; bottom: 45px; }.block { transform: scale(.75) rotate(12deg); }.section-heading { display: block; }.section-heading > p { margin-top: 13px; }.game-section { padding-top: 70px; padding-bottom: 70px; }.feature-grid { grid-template-columns: 1fr; grid-template-rows: 280px repeat(3, 205px); }.feature-world { grid-column: auto; }.feature-card h3 { font-size: 18px; }.download-inner { grid-template-columns: 1fr; padding-block: 65px; gap: 28px; }.download-copy h2 { font-size: 46px; }.download-panel { transform: none; }.account-section { padding-block: 65px; }.account-card { grid-template-columns: 1fr; padding: 23px; gap: 16px; }.account-status { grid-column: 1; }.account-emblem { width: 76px; height: 76px; }.account-emblem img { width: 68px; height: 68px; }.faq-section { padding-bottom: 70px; }.footer-inner { padding-block: 22px; flex-wrap: wrap; }.footer-inner p { order: 3; width: 100%; }.footer-copy { margin-left: auto; }
 }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; } }
+
+
+/* KitaCat ID authentication preview */
+.account-auth-panel {
+  min-width: 220px;
+  max-width: 290px;
+  width: 100%;
+  padding: 15px;
+  border: 1px solid rgba(240,239,219,.13);
+  border-radius: 9px;
+  background: rgba(0,0,0,.13);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+.account-auth-panel[hidden] { display: none !important; }
+.account-state-dot, .signed-in-dot { width: 8px; height: 8px; display: inline-block; border-radius: 50%; background: #eab15d; box-shadow: 0 0 10px rgba(234,177,93,.35); }
+.account-auth-panel > strong { color: #dce8d4; font-size: 11px; letter-spacing: .02em; }
+.account-auth-panel > small { color: #9eaf9b; font-size: 9px; line-height: 1.55; }
+.google-signin-button, .account-signout-button {
+  width: 100%; min-height: 42px; border: 0; border-radius: 6px; cursor: pointer;
+  display: flex; align-items: center; justify-content: center; gap: 10px;
+  font: inherit; font-size: 11px; font-weight: 850; transition: transform .16s ease, background .16s ease, opacity .16s ease;
+}
+.google-signin-button { background: #f5f4ef; color: #263126; margin-top: 5px; }
+.google-signin-button:hover:not(:disabled) { background: #fff; transform: translateY(-1px); }
+.google-signin-button:disabled, .account-signout-button:disabled { opacity: .55; cursor: wait; }
+.google-g { width: 19px; height: 19px; display: grid; place-items: center; border-radius: 50%; background: #fff; color: #4285f4; font-size: 15px; font-weight: 950; box-shadow: 0 0 0 1px #e6e8ed; }
+.auth-message { min-height: 25px; overflow-wrap: anywhere; }
+.auth-message[data-kind="error"] { color: #ffb1a4; }
+.auth-message[data-kind="success"] { color: #a9d69b; }
+.profile-heading { display: flex; align-items: center; gap: 10px; width: 100%; min-width: 0; }
+.profile-heading img { flex: 0 0 38px; width: 38px; height: 38px; object-fit: cover; border-radius: 50%; background: #324531; }
+.profile-heading div { min-width: 0; }
+.profile-heading strong, .profile-heading small { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.profile-heading strong { color: #e5eee0; font-size: 11px; }
+.profile-heading small { color: #9eaf9b; font-size: 9px; margin-top: 4px; max-width: 190px; }
+.signed-in-pill { display: inline-flex; align-items: center; gap: 6px; color: #a9d69b; font-size: 8px; font-weight: 900; letter-spacing: .12em; }
+.signed-in-dot { width: 6px; height: 6px; background: #8bc77a; box-shadow: 0 0 9px rgba(139,199,122,.45); }
+.account-signout-button { min-height: 34px; background: rgba(255,255,255,.07); color: #dbe6d6; border: 1px solid rgba(255,255,255,.1); }
+.account-signout-button:hover:not(:disabled) { background: rgba(255,255,255,.12); }
+.account-footnote a { color: #b6d59d; text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 850px) {
+  .account-auth-panel { grid-column: 2; max-width: 330px; }
+}
+@media (max-width: 580px) {
+  .account-auth-panel { grid-column: 1; max-width: none; }
+}

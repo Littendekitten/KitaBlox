@@ -21,7 +21,7 @@
 
   if (isPlaceholder) {
     versionEl.textContent = config.fallbackVersion || "Alpha build";
-    statusEl.textContent = "Add your public GitHub repository in site-config.js to connect downloads.";
+    statusEl.textContent = "The site address is configured. Add the separate KitaBlox game repository in site-config.js to enable automatic downloads.";
     dateEl.textContent = "Waiting for repository setup";
     return;
   }
