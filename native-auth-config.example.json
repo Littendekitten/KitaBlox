@@ -1,0 +1,10 @@
+{
+  "firebase": {
+    "apiKey": "AIzaSyD00fU6Eszz-hGmlr3P618jL5EoDxxWiYA",
+    "authDomain": "kitablox.firebaseapp.com",
+    "projectId": "kitablox",
+    "appId": "1:701333528621:web:fe0da62d5c815750ead8a4"
+  },
+  "googleDesktopOAuthClientId": "REPLACE_WITH_GOOGLE_DESKTOP_OAUTH_CLIENT_ID.apps.googleusercontent.com",
+  "scopes": ["openid", "email", "profile"]
+}

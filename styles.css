@@ -180,3 +180,22 @@ h1, h2, h3, p { margin-top: 0; }
 @media (max-width: 580px) {
   .account-auth-panel { grid-column: 1; max-width: none; }
 }
+
+/* Planned Google-account game access explainer (no website sign-in). */
+.access-card { grid-template-columns: 90px minmax(0, 1fr) minmax(175px, 220px); }
+.access-card .account-emblem { width: 86px; height: 86px; }
+.access-card .account-emblem img { width: 76px; height: 76px; }
+.access-card .account-copy h2 { font-size: clamp(25px, 3vw, 35px); }
+.access-card .account-status { align-self: stretch; display: flex; flex-direction: column; justify-content: center; }
+.access-card .account-status small { line-height: 1.75; }
+.account-footnote a { color: #b6d59d; text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 850px) {
+  .access-card { grid-template-columns: 76px 1fr; }
+  .access-card .account-emblem { width: 72px; height: 72px; }
+  .access-card .account-emblem img { width: 64px; height: 64px; }
+  .access-card .account-status { grid-column: 2; width: 100%; }
+}
+@media (max-width: 580px) {
+  .access-card { grid-template-columns: 1fr; }
+  .access-card .account-status { grid-column: 1; }
+}
