@@ -16,22 +16,22 @@
     <a class="header-cta" href="index.html">Back to site ↗</a>
   </header>
   <main class="section-wrap" style="padding-top:72px;padding-bottom:100px;max-width:850px">
-    <div class="section-kicker">PRIVACY / PRE-RELEASE NOTES</div>
+    <div class="section-kicker">PRIVACY / ALPHA DISCLOSURE</div>
     <h1 style="font-size:clamp(38px,6vw,58px);margin:14px 0 18px">Privacy and account notes</h1>
-    <p style="color:#b4c2b0;line-height:1.75">This page describes the intended account design. It is not a complete legal privacy policy. Before public account launch, KitaCat should publish a complete notice, a monitored support contact and a clear account-deletion process. Have a trusted adult review these arrangements before inviting players.</p>
+    <p style="color:#b4c2b0;line-height:1.75">This is an alpha-stage privacy disclosure, not a complete legal privacy policy. Before a broad public account launch, KitaCat should publish a full notice, a monitored support contact and a clear account-deletion process. Have a trusted adult review the arrangements before inviting players.</p>
     <h2>The download website</h2>
-    <p style="color:#aab8a6;line-height:1.75">The GitHub Pages website is public. It does not require Google sign-in to view the site or download the game. The download section retrieves public release information from the configured GitHub repository. Firebase Authentication and Google sign-in are not loaded by this website version.</p>
-    <h2>Planned game sign-in</h2>
-    <p style="color:#aab8a6;line-height:1.75">The intended native game flow uses Google as the identity provider and Firebase Authentication to create a Firebase user identity. The game should request only the basic OpenID Connect scopes needed to identify the player (openid, email and profile). KitaBlox must never ask for or store a Google password. The actual native sign-in and backend ownership check are not implemented by this static website package.</p>
+    <p style="color:#aab8a6;line-height:1.75">The public website does not require Google sign-in. Its download section may retrieve public release metadata from the game repository or link directly to an HTTPS player package. The website itself does not load Firebase Authentication or collect game sign-in credentials.</p>
+    <h2>Game sign-in</h2>
+    <p style="color:#aab8a6;line-height:1.75">The native Windows client includes a Google OAuth authorization-code flow with PKCE and requests only the basic identity scopes (openid, email and profile). It opens the system browser; KitaBlox does not ask players to type a Google password into the game. The returned identity token is exchanged with Firebase Authentication. Successful operation still depends on the selected Google OAuth configuration, Firebase provider settings and deployed KitaCat session functions.</p>
     <h2>Ownership checks</h2>
-    <p style="color:#aab8a6;line-height:1.75">A Google login identifies an account; it does not prove that the account owns KitaBlox. A trusted KitaCat backend must verify the Firebase ID token and check a server-managed entitlement record. Purchase confirmations must be verified by the backend, not by a value supplied by the game client. No payment provider or live purchase/entitlement service is configured by this site package.</p>
+    <p style="color:#aab8a6;line-height:1.75">A Google login identifies an account; it does not by itself prove entitlement to play. The game sends the Firebase identity token to the configured session-claim function, which must verify the token and check a server-managed entitlement record. Refresh and release functions manage the online session. Do not trust a purchase or entitlement value supplied by the game client. The live backend and entitlement records must be tested before a public release.</p>
     <h2>Offline play and sessions</h2>
-    <p style="color:#aab8a6;line-height:1.75">The proposed offline model allows single-player play for a limited grace period after a successful online ownership check. Multiplayer and other online services require a connection. An online backend can limit concurrent sessions, but devices that are all offline cannot coordinate a global one-device limit. Local credential material should be stored using Windows Credential Manager or DPAPI rather than plain text files.</p>
+    <p style="color:#aab8a6;line-height:1.75">The current alpha does not promise offline entitlement or offline session renewal. The native client keeps the active Firebase tokens in memory while it refreshes the session and releases it on shutdown. Local worlds, settings, skins and JavaScript mods are stored under %APPDATA%\KitaBlox and are not uploaded by the single-player save/skin/mod code.</p>
     <h2>Data minimization</h2>
-    <p style="color:#aab8a6;line-height:1.75">The planned service should use Firebase UID as the stable account key and collect only the data needed for ownership, sessions, support and requested game features. It should not store Google passwords. Do not store service-account credentials or private OAuth secrets in the public game executable or website repository.</p>
+    <p style="color:#aab8a6;line-height:1.75">The backend should use Firebase UID as the stable account key and collect only the data needed for ownership, sessions, support and requested game features. It must not store Google passwords. The public player package contains only the Firebase web API key, Google Desktop OAuth client ID and public HTTPS function URLs. Firebase Admin service-account credentials and OAuth client secrets must remain private and must never be embedded in the player ZIP or website.</p>
     <h2>Contact and deletion</h2>
     <p style="color:#aab8a6;line-height:1.75">A monitored KitaCat support address and self-service account deletion process have not yet been published. These need to exist before account registration is opened publicly.</p>
-    <p style="color:#7f907d;font-size:12px;margin-top:34px">Last updated: December 6, 2026 · Pre-release design disclosure, not a complete privacy policy or legal advice.</p>
+    <p style="color:#7f907d;font-size:12px;margin-top:34px">Last updated: December 8, 2026 · Pre-release design disclosure, not a complete privacy policy or legal advice.</p>
   </main>
 </body>
 </html>

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101a14">
+  <meta name="description" content="KitaBlox alpha release notes and feature status.">
+  <title>Release notes — KitaBlox</title>
+  <link rel="icon" href="assets/favicon.ico" sizes="any">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><img src="assets/kitablox-cat.png" alt="KitaBlox cat" class="brand-icon"><span class="brand-word">Kita<span>Blox</span><small>A KITACAT GAME</small></span></a>
+    <nav class="main-nav"><a href="index.html#game">The game</a><a href="index.html#customize">Customize</a><a href="index.html#downloads">Downloads</a></nav>
+    <a class="header-cta" href="index.html">Back to site ↗</a>
+  </header>
+  <main class="section-wrap" style="padding-top:72px;padding-bottom:100px;max-width:900px">
+    <div class="section-kicker">RELEASE NOTES / ALPHA</div>
+    <h1 style="font-size:clamp(38px,6vw,58px);margin:14px 0 18px">KitaBlox 0.5.8-alpha</h1>
+    <p style="color:#b4c2b0;line-height:1.75">This is a development milestone, not a claim of full Minecraft Java Edition parity. The Windows player package becomes available on the download page after a Windows build has been compiled, tested and published.</p>
+
+    <h2>Player skins and camera</h2>
+    <ul>
+      <li>Import standard 64×64 Java skin PNG files from <code>%APPDATA%\KitaBlox\skins</code>.</li>
+      <li>Render the base skin plus transparent outer layers such as hat, jacket, sleeves and trousers.</li>
+      <li>Press F5 to cycle first-person, third-person back and third-person front views.</li>
+      <li>Uses the classic four-pixel arm model; slim/Alex arms and legacy 64×32 skins are not yet supported.</li>
+    </ul>
+
+    <h2>JavaScript data mods</h2>
+    <ul>
+      <li>Embedded QuickJS runtime; no separate Java install is required.</li>
+      <li>Register custom items and blocks with namespaced IDs.</li>
+      <li>Configure stack size, food values, placeable block links, mining hardness, drops, transparency and light emission.</li>
+      <li>Mods page can reload `.js` files and grant test stacks for registered items.</li>
+      <li>Sandbox limits include memory, stack, file size, mod count, entry count and execution deadline.</li>
+    </ul>
+    <p style="color:#aab8a6;line-height:1.75">This alpha does not load Java `.jar` files or native DLL/Rust plugins. Arbitrary gameplay callbacks, custom textures/resource packs, mod recipes and multiplayer mod synchronization are not implemented yet.</p>
+
+    <h2>AppData and saves</h2>
+    <ul>
+      <li>User data is stored under <code>%APPDATA%\KitaBlox</code>.</li>
+      <li>Worlds live in <code>saves</code>; skins, mods, settings and logs have separate folders.</li>
+      <li>Older data under <code>%APPDATA%\KitaCat\KitaBlox</code> is copied on first launch without deleting the original.</li>
+    </ul>
+
+    <h2>Release packaging</h2>
+    <p style="color:#aab8a6;line-height:1.75">The private developer build script creates a separate player ZIP containing the Windows executable, public runtime configuration, license and player guides. The player ZIP is intended to exclude Rust source files, Cargo metadata, build scripts and developer tools. No Windows executable is included in this website source package; the official download link remains inactive until a compiled player ZIP is published.</p>
+    <p style="margin-top:42px"><a class="text-link" href="index.html#downloads">Back to Windows downloads ↗</a></p>
+  </main>
+</body>
+</html>

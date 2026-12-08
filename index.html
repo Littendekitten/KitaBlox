@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#101a14">
-  <meta name="description" content="KitaBlox is an independent voxel survival game by KitaCat. Download the Windows alpha for free, then sign in with Google inside the game to verify ownership.">
+  <meta name="description" content="KitaBlox is an independent voxel survival sandbox by KitaCat. Explore a changing world, choose a player skin, switch camera views with F5 and extend the game with sandboxed JavaScript data mods.">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="KitaBlox — A KitaCat Game">
-  <meta property="og:description" content="Download KitaBlox for free. Google sign-in and ownership verification happen inside the game.">
-  <meta property="og:url" content="https://littendekitten.github.io/">
+  <meta property="og:title" content="KitaBlox — Build a world of your own">
+  <meta property="og:description" content="Explore, build, customize your player and discover community-made JavaScript mods in KitaBlox.">
+  <meta property="og:url" content="https://kitablox.partybag.com/">
   <meta property="og:image" content="assets/kitablox-cat.png">
-  <link rel="canonical" href="https://littendekitten.github.io/">
-  <title>KitaBlox — A KitaCat Game</title>
+  <link rel="canonical" href="https://kitablox.partybag.com/">
+  <title>KitaBlox — Build a world of your own</title>
   <link rel="icon" href="assets/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-64.png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
@@ -30,6 +30,7 @@
     </a>
     <nav class="main-nav" aria-label="Main navigation">
       <a href="#game">The game</a>
+      <a href="#customize">Customize</a>
       <a href="#downloads">Downloads</a>
       <a href="#access">Game access</a>
       <a href="#faq">FAQ</a>
@@ -43,15 +44,15 @@
         <div class="eyebrow"><span class="eyebrow-dot"></span> MADE BY KITACAT <span class="eyebrow-divider">/</span> INDEPENDENT VOXEL GAME</div>
         <h1>Your world.<br><span>Your adventure.</span></h1>
         <p class="hero-lede">Explore strange places, gather what you need, build somewhere to call home, and see what waits beyond the next hill.</p>
-        <p class="hero-note">KitaBlox is an independent voxel survival game in active alpha development. The Windows download is free; game access is checked after Google sign-in inside the game.</p>
+        <p class="hero-note">An independent voxel survival game in active alpha. Make your character yours with 64×64 skins, press F5 to switch between three camera views, and add community-made JavaScript data mods.</p>
         <div class="hero-actions">
           <a class="button button-primary" href="#downloads">Download for Windows <span aria-hidden="true">↓</span></a>
           <a class="button button-quiet" href="#game">Discover the game</a>
         </div>
         <div class="hero-meta">
-          <span><i class="meta-square meta-orange"></i> Windows builds</span>
-          <span><i class="meta-square meta-green"></i> Rust-powered</span>
-          <span><i class="meta-square meta-blue"></i> Alpha in progress</span>
+          <span><i class="meta-square meta-orange"></i> Windows x64</span>
+          <span><i class="meta-square meta-green"></i> Custom skins</span>
+          <span><i class="meta-square meta-blue"></i> JavaScript mods</span>
         </div>
       </div>
 
@@ -96,27 +97,70 @@
         </article>
         <article class="feature-card feature-community">
           <div class="community-pixels" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-          <span class="feature-number">04</span><h3>Built to keep evolving.</h3><p>More blocks, creatures, customization and community features are part of the roadmap.</p>
+          <span class="feature-number">04</span><h3>A world that keeps growing.</h3><p>New building pieces, creatures and systems arrive as the alpha develops.</p>
+        </article>
+        <article class="feature-card feature-views">
+          <div class="feature-symbol view-symbol" aria-hidden="true">F5</div>
+          <span class="feature-number">05</span><h3>See it your way.</h3><p>Cycle between first person, third-person back and third-person front with F5.</p>
+        </article>
+        <article class="feature-card feature-skins">
+          <div class="feature-symbol skin-symbol" aria-hidden="true">▣</div>
+          <span class="feature-number">06</span><h3>Make your player yours.</h3><p>Choose a standard 64×64 PNG skin and see your character in third person.</p>
+        </article>
+        <article class="feature-card feature-mods">
+          <div class="feature-symbol mods-symbol" aria-hidden="true">{ }</div>
+          <span class="feature-number">07</span><h3>Extend the sandbox.</h3><p>Install sandboxed JavaScript data mods that add custom items and blocks.</p>
         </article>
       </div>
-      <p class="alpha-disclaimer">Features shown describe the project's direction; availability can vary between alpha builds.</p>
+      <p class="alpha-disclaimer">KitaBlox is an independent alpha project. Some imported block properties and mod interactions are still being expanded.</p>
+    </section>
+
+    <section class="section-wrap customize-section" id="customize">
+      <div class="section-heading">
+        <div><div class="section-kicker">02 / MAKE IT YOURS</div><h2>Your character. Your camera. Your mods.</h2></div>
+        <p>Personalize your look, change how you see the world, and add carefully sandboxed custom content.</p>
+      </div>
+      <div class="customize-grid">
+        <article class="customize-card skin-card">
+          <div class="skin-preview-wrap" aria-hidden="true"><img src="assets/player-skin-demo.png" alt=""><span>64 × 64</span></div>
+          <div class="customize-kicker">PLAYER SKINS</div>
+          <h3>Bring your own 64×64 skin.</h3>
+          <p>Drop a standard Java skin PNG into your KitaBlox skins folder, then select it from the in-game Skins page. Transparent outer layers are rendered too.</p>
+        </article>
+        <article class="customize-card mod-card">
+          <div class="mod-code-preview" aria-hidden="true"><span>globalThis.KitaBloxMod</span><b>{</b><i>items: [ ... ]</i><i>blocks: [ ... ]</i><b>}</b></div>
+          <div class="customize-kicker">COMMUNITY MODS</div>
+          <h3>Build with JavaScript.</h3>
+          <p>QuickJS-powered data mods can register custom items and blocks with names, stack limits, mining properties, placement, drops and light settings.</p>
+          <a class="text-link" href="#faq">See mod support details <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="example-mods/Greener-Grass.js" download>Download the example mod <span aria-hidden="true">↓</span></a>
+        </article>
+        <article class="customize-card view-card">
+          <div class="camera-preview" aria-hidden="true"><span>1ST</span><span>3RD ↗</span><span>↙ 3RD</span></div>
+          <div class="customize-kicker">THREE CAMERA VIEWS</div>
+          <h3>Tap F5 to cycle views.</h3>
+          <div class="view-steps"><span><b>01</b> First person</span><span><b>02</b> Third-person back</span><span><b>03</b> Third-person front</span></div>
+        </article>
+      </div>
+      <div class="mod-note"><strong>Why JavaScript?</strong> KitaBlox uses one embedded, restricted runtime, so players don't need a separate Java installation. The current alpha supports declarative content mods; native plugins, JAR files, custom textures and arbitrary gameplay callbacks are not supported.</div>
     </section>
 
     <section class="download-section" id="downloads">
       <div class="section-wrap download-inner">
         <div class="download-copy">
-          <div class="section-kicker section-kicker-light">02 / GET THE GAME</div>
+          <div class="section-kicker section-kicker-light">03 / GET THE GAME</div>
           <h2>Ready to enter<br><span>your world?</span></h2>
-          <p>Download the Windows game for free. No website sign-in is required to download it. The game itself will ask you to sign in with Google and verify your ownership before unlocking play.</p>
+          <p>Download the official Windows x64 player package. It contains the game executable, license and the files players need — not the Rust source code or developer build tools. Google sign-in and the online ownership check happen inside the authenticated game build.</p>
           <div class="download-platform"><span class="windows-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span><strong>Windows</strong><small>Windows 10/11 · x64 release builds</small></span></div>
         </div>
         <div class="download-panel">
           <div class="download-panel-head"><span class="panel-label">LATEST RELEASE</span><span class="alpha-pill">ALPHA</span></div>
-          <div class="release-version" id="release-version">0.4.1 Alpha</div>
-          <div class="release-status" id="release-status" role="status" aria-live="polite">Connect the public game-release repository to load downloads.</div>
-          <a class="button button-download is-disabled" id="download-windows" href="#downloads" aria-disabled="true">Windows download <span aria-hidden="true">↓</span></a>
+          <div class="release-version" id="release-version">0.5.8 Alpha</div>
+          <div class="release-status" id="release-status" role="status" aria-live="polite">The official Windows x64 ZIP will appear here when the release is published.</div>
+          <a class="button button-download is-disabled" id="download-windows" href="#downloads" aria-disabled="true">Download Windows ZIP <span aria-hidden="true">↓</span></a>
           <a class="release-link" id="view-release" href="#downloads" aria-disabled="true">View release notes <span aria-hidden="true">↗</span></a>
-          <div class="release-foot"><span id="release-date">Release date: not connected</span><span>● KitaCat</span></div>
+          <div class="release-foot"><span id="release-date">Version 0.5.8-alpha · Windows x64</span><span>● KitaCat</span></div>
+          <div class="package-contents">PLAYER ZIP <span>EXE</span><span>LICENSE</span><span>CONFIG</span><span>GUIDES</span></div>
         </div>
       </div>
     </section>
@@ -125,29 +169,32 @@
       <div class="account-card access-card">
         <div class="account-emblem"><img src="assets/kitablox-cat.png" alt="KitaBlox orange cat mascot"></div>
         <div class="account-copy">
-          <div class="section-kicker">03 / GAME ACCESS</div>
-          <h2>One Google sign-in.<br><span>Your game library.</span></h2>
-          <p>Sign in with Google from the KitaBlox game. The game will ask the KitaCat service to verify that this Google account owns KitaBlox. No separate KitaCat ID, password or username is planned.</p>
+          <div class="section-kicker">04 / GAME ACCESS</div>
+          <h2>Sign in inside the game.<br><span>Play on your account.</span></h2>
+          <p>The authenticated Windows build uses Google sign-in, Firebase Authentication and KitaCat's session/entitlement functions. A successful Google sign-in identifies the account; the backend must separately confirm that the account is allowed to play.</p>
           <div class="account-chips"><span>Google account</span><span>Firebase Authentication</span><span>Account-bound ownership</span></div>
         </div>
         <div class="account-status">
-          <strong><span class="status-pulse"></span> PLANNED ACCESS FLOW</strong>
-          <small>1. Download the game free.<br>2. Sign in with Google in-game.<br>3. Verify ownership online.<br>4. Play on that account.</small>
+          <strong><span class="status-pulse"></span> AUTHENTICATED BUILD</strong>
+          <small>1. Download the player ZIP.<br>2. Sign in with Google in-game.<br>3. KitaCat checks the entitlement.<br>4. The session is activated.</small>
         </div>
       </div>
-      <div class="account-footnote">This website is public and does not sign you in. Google authentication, ownership checks and offline access belong inside the native game. The secure purchase/entitlement backend and native Google login still need to be implemented and tested before this access model is live. See <a href="AUTH-ARCHITECTURE.md">the authentication design</a>.</div>
+      <div class="account-footnote">This website does not collect Google sign-in details. The native game handles OAuth and sends the Firebase identity token to the configured KitaCat backend. The backend must be deployed and operational for the ownership check to succeed. See the <a href="privacy.html">privacy and account information</a>.</div>
     </section>
 
     <section class="section-wrap faq-section" id="faq">
-      <div class="section-heading"><div><div class="section-kicker">04 / GOOD TO KNOW</div><h2>Quick answers.</h2></div><p>More details will be added as KitaBlox moves through alpha.</p></div>
+      <div class="section-heading"><div><div class="section-kicker">05 / GOOD TO KNOW</div><h2>Quick answers.</h2></div><p>More details will be added as KitaBlox moves through alpha.</p></div>
       <div class="faq-list">
-        <details><summary>Is the download free?</summary><p>Yes. The installer or executable can be downloaded without signing in to this website. The game itself will require a Google sign-in and a server-verified ownership entitlement before unlocking play.</p></details>
+        <details><summary>Is the download free?</summary><p>Yes. The source-free Windows player ZIP is intended to be free to download from the official KitaBlox site. The authenticated game build requires Google sign-in and a server-verified entitlement before unlocking play.</p></details>
         <details><summary>Do I need a Microsoft account?</summary><p>No. KitaBlox is an independent game. The planned native launcher uses Google sign-in through Firebase Authentication, not Microsoft or Xbox accounts.</p></details>
         <details><summary>Does Google sign-in mean I own the game?</summary><p>No. Google sign-in proves which Google account is signing in. A separate trusted KitaCat backend must check whether that Firebase user has an active KitaBlox ownership entitlement. Do not treat a successful Google login alone as a purchase.</p></details>
-        <details><summary>Can I play offline?</summary><p>The planned model allows single-player offline play after a successful online ownership check on that device, using a locally protected, time-limited offline grant. Multiplayer and online features still require a connection. A disconnected device cannot know whether another disconnected device is using the same account.</p></details>
+        <details><summary>Can I play offline?</summary><p>The current authenticated client requires an online Google/Firebase sign-in and server session check. A reliable offline entitlement/grace-period system is not yet implemented, so offline access is not promised in this alpha.</p></details>
         <details><summary>Can two devices use the same account at once?</summary><p>When online, a server-side session lease can limit an account to one active game session. A local process lock can prevent two copies on the same PC. A strict global one-device limit cannot be reliably enforced while multiple devices are offline.</p></details>
-        <details><summary>Where do I report a bug?</summary><p>Use the official game's GitHub Issues page once the repository is connected. Include your game version, what you expected, what happened and any relevant log.</p></details>
-        <details><summary>Can I make mods?</summary><p>Modding support is part of the direction for KitaBlox. Check the documentation and licence for the specific build before installing or sharing mods.</p></details>
+        <details><summary>Where do I report a bug?</summary><p>Use the official KitaBlox support channel once it is published. Include your game version, what you expected, what happened and any relevant log. Do not post private account tokens, OAuth secrets or service-account files.</p></details>
+        <details><summary>How do I change camera view?</summary><p>Press F5 while playing to cycle through first person, third-person back and third-person front.</p></details>
+        <details><summary>How do I use my own skin?</summary><p>Use a standard 64×64 Java skin PNG. Put it in %APPDATA%\KitaBlox\skins, open the Skins page in the launcher, reload and select it. This alpha renders the base skin and transparent outer layers; slim/Alex arms are not yet supported.</p></details>
+        <details><summary>Can I make mods?</summary><p>Yes. KitaBlox supports sandboxed JavaScript data mods using QuickJS. Mods can add items and blocks that use the game's existing inventory, placement, mining, drop, light and rendering paths. Java JARs and native plugins are not supported. Download the example mod above to inspect the supported data format.</p></details>
+        <details><summary>Does the player ZIP include source code?</summary><p>No. The public player ZIP is created from the build output and contains the executable, license, public runtime configuration and player documentation. Rust source files, Cargo files, build scripts and developer tools stay in the private development project.</p></details>
       </div>
     </section>
   </main>
@@ -156,7 +203,7 @@
     <div class="section-wrap footer-inner">
       <a class="brand footer-brand" href="#top"><img src="assets/kitablox-cat.png" alt="" class="brand-icon"><span class="brand-word">Kita<span>Blox</span><small>A KITACAT GAME</small></span></a>
       <p>Made with curiosity, blocks and a little orange cat.</p>
-      <span class="footer-copy">© <span id="year"></span> KitaCat · <a href="privacy.html">Privacy</a> · Independent game project</span>
+      <span class="footer-copy">© <span id="year"></span> KitaCat · <a href="privacy.html">Privacy</a> · <a href="LICENSE.txt">License</a> · <a href="#customize">Mods</a> · Independent game project</span>
     </div>
   </footer>
 </body>

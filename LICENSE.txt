@@ -1,0 +1,31 @@
+KitaBlox License
+
+Copyright (c) 2026 KitaCat. All rights reserved.
+
+KitaBlox is free to play, but it is not open source. It may only be
+downloaded from KitaCat's official download page(s).
+
+You MAY:
+  1. Download and play KitaBlox for free, for personal use.
+  2. Make and share mods for KitaBlox (for example the JavaScript mods the
+     game loads), as long as the mod does not contain any part of KitaBlox
+     itself (its program, source code, textures or other assets).
+  3. Make videos, streams and screenshots of the game.
+
+You MAY NOT:
+  1. Share, upload, host or redistribute KitaBlox, its executable, its source
+     code or any of its files, whether original or modified, free or paid.
+     People who want the game must get it from KitaCat.
+  2. Sell, resell, rent or charge for KitaBlox or access to it, or put it
+     behind ads, paywalls or donation-gated links.
+  3. Modify, decompile or reverse-engineer KitaBlox, or publish changed
+     versions of it. Mods that use the game's own mod system are the only
+     allowed way to change it.
+  4. Use KitaBlox's code, textures, name or cat logo in another product.
+
+KitaCat may end your permission to use KitaBlox at any time if you break
+these rules.
+
+KitaBlox is provided "as is", without warranty. KitaCat is not liable for any
+damages from its use. KitaBlox is an independent project and is not affiliated
+with Mojang or Microsoft.
